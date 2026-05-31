@@ -46,12 +46,12 @@ class GildedRoseTest {
         "Conjured Mana Cake| 0  | 3  | -1 | 0"
     }, delimiter = '|')
     void when_updateQuality__thenItsValuesChangeCorrectly(String itemName,
-                                                                       int initialSellIn,
-                                                                       int initialQuality,
-                                                                       int expectedSellIn,
-                                                                       int expectedQuality) {
+                                                          int initialSellIn,
+                                                          int initialQuality,
+                                                          int expectedSellIn,
+                                                          int expectedQuality) {
         // GIVEN
-        Item[] items = new Item[] { new Item(itemName, initialSellIn, initialQuality) };
+        Item[] items = new Item[]{new Item(itemName, initialSellIn, initialQuality)};
 
         GildedRose app = new GildedRose(items);
 
